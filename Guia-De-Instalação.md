@@ -60,16 +60,23 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 
 <img width="263" height="177" alt="image" src="https://github.com/user-attachments/assets/cb9f72e1-f6bf-43b4-afca-31e18694775a" />
 
+***
+
 
 ## ✍️Guias De Uso / Funcionalidades - Interface
 
 **No canto superior esquerdo, o usuário pode estar alterando a personalidade do bot para engraçada,formal ou rude. (Segue objeto citado circundado de vermelho na imagem)**
 <img width="1436" height="600" alt="fotopersonc" src="https://github.com/user-attachments/assets/f3ec0db9-7023-480e-8bbf-ea98abe95658" />
 
-Ao lado esquerdo o EcoBot mostrará as 5 interações anteriores. 
+**Ao lado esquerdo o EcoBot mostrará as 5 interações anteriores.**
 
 <img width="1417" height="600" alt="interações" src="https://github.com/user-attachments/assets/105c2142-a3fe-49e7-a2f5-0465bad1377f" />
 
+**Na parte de conversa com o bot, o usuário deve colocar sua pergunta na lacuna escrita "Digite sua pergunta" (circundado de verme na foto abaixo)**
+
+**Logo após a interação aparecerá um bloco com o nome "Pergunta: "sua pergunta" " (circundado de verde na foto abaixo)**
+
+**Depois, aparecerá a resposta do EcoBot. (circuncidado de amarelo na foto abaixo)**
 
 
-
+<img width="1295" height="749" alt="conversas" src="https://github.com/user-attachments/assets/1069652e-1f67-433d-8d9b-d972b0dc2f5a" />
