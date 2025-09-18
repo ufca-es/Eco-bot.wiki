@@ -43,7 +43,7 @@ Além de ensinar, o projeto também serve como exemplo prático de programação
 
 ***
 
-## Tecnologias utilizadas
+## 🛠️Tecnologias utilizadas
 
 * `Python 3.x`
 
