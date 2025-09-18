@@ -1,29 +1,29 @@
 
 ## 🎯 Requisitos Obrigatórios
 
-O chatbot deve:
+### O chatbot deve:
 
-Ser implementado com uso de classes;
+1. Ser implementado com uso de classes;
 
-Ter interface gráfica (GUI) em Python;
+1. Ter interface gráfica (GUI) em Python;
 
-Possuir fluxo de atendimento com condicionais;
+1. Possuir fluxo de atendimento com condicionais;
 
-Usar listas e dicionários para armazenamento de dados;
+1. Usar listas e dicionários para armazenamento de dados;
 
-Ler dados de um arquivo .txt;
+1. Ler dados de um arquivo .txt;
 
-Gerar relatórios (resumo da interação);
+1. Gerar relatórios (resumo da interação);
 
-Ter código modularizado (funções e classes);
+1. Ter código modularizado (funções e classes);
 
-Usar docstrings para documentação interna;
+1. Usar docstrings para documentação interna;
 
-Ser documentado em um repositório GitHub público.
+1. Ser documentado em um repositório GitHub público.
 
-📌 Tasks do Projeto
+### 📌 Tasks do Projeto
 
-Entrega 01 – Planejamento 
+**Entrega 01 – Planejamento** 
 
 Task 01: Definir o tema do chatbot.
 
@@ -39,7 +39,7 @@ Task 06: Criar arquivo de perguntas/respostas.
 
 Task 07: Iniciar interface principal (loop no terminal).
 
- Funcionalidades Intermediárias
+**Entrega 02 - Funcionalidades Intermediárias**
 
 
 Task 08: Implementar troca de personalidade em execução.
@@ -52,7 +52,7 @@ Task 11: Exibir histórico anterior (últimas 5 interações).
 
 Task 12: Salvar histórico de conversas em .txt.
 
-Entrega 03 – Estatísticas e Relatórios
+**Entrega 03 – Estatísticas e Relatórios**
 
 
 Task 13: Coletar estatísticas (total de interações, pergunta mais feita, uso de personalidades).
@@ -63,7 +63,7 @@ Task 15: Exibir sugestões de perguntas frequentes.
 
 Task 16: Organizar classes e arquivos em módulos distintos.
 
-Entrega Final 
+**Entrega Final**
 
 Task 17: Código-fonte organizado em módulos.
 
