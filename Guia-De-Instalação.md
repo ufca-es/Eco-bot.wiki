@@ -9,7 +9,7 @@
 3. Execute o projeto:
 * `python main.py`
 
-## Sistema de Personalidades
+## 📚Sistema de Personalidades
 
 O EcoBot pode responder de diferentes formas, dependendo da personalidade escolhida pelo usuário:
 
