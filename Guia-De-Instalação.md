@@ -99,3 +99,16 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 
 
 <img width="1275" height="759" alt="conversa limpa" src="https://github.com/user-attachments/assets/b901bb8e-c3e2-468b-8b7a-b871f89063e8" />
+
+
+**No canto inferior esquerdo, acima do ícone da lixeira, há um ícone de um Disket seguido com a frase "Salvar conversa"**
+
+
+
+<img width="1416" height="787" alt="salvar conversa" src="https://github.com/user-attachments/assets/e6798589-222d-4399-9b0a-c9d1beb26771" />
+
+**Após o usuário clicar em salvar, aparecer a interação do usuário na parte de Downloads (destacado em verde na foto abaixo)**
+
+<img width="1058" height="813" alt="conversasalva" src="https://github.com/user-attachments/assets/6599d2fc-6d40-407f-bd54-72488e8b94b9" />
+
+
