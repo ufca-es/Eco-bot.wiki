@@ -40,3 +40,17 @@ Além de ensinar, o projeto também serve como exemplo prático de programação
 * `Reduzir contaminação por descarte inadequado através da educação`
 
 * `Fomentar hábitos sustentáveis no dia a dia dos usuários`
+
+***
+
+## Tecnologias utilizadas
+
+* `Python 3.x`
+
+* `Tkinter (Interface gráfica)`
+
+* `Programação Orientada a Objetos (POO)`
+
+* `Manipulação de arquivos .txt e JSON`
+
+* `Dicionários de dados para armazenamento de informações`
