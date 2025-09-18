@@ -2,7 +2,7 @@ Este projeto está sendo desenvolvido como parte da disciplina Fundamentos de Pr
 
 O trabalho consiste em criar um chatbot temático em Python, aplicando conceitos de programação, modularização, uso de arquivos, dicionários, listas e boas práticas de desenvolvimento.
 
-🎯 Requisitos Obrigatórios
+## 🎯 Requisitos Obrigatórios
 
 O chatbot deve:
 
@@ -25,9 +25,8 @@ Usar docstrings para documentação interna;
 Ser documentado em um repositório GitHub público.
 
 📌 Tasks do Projeto
-Entrega 01 – Planejamento
 
-(05/09/2025) – 20% da nota
+Entrega 01 – Planejamento 
 
 Task 01: Definir o tema do chatbot.
 
@@ -43,9 +42,8 @@ Task 06: Criar arquivo de perguntas/respostas.
 
 Task 07: Iniciar interface principal (loop no terminal).
 
-Entrega 02 – Funcionalidades Intermediárias
+ Funcionalidades Intermediárias
 
-(10/09/2025) – 20% da nota
 
 Task 08: Implementar troca de personalidade em execução.
 
@@ -59,7 +57,6 @@ Task 12: Salvar histórico de conversas em .txt.
 
 Entrega 03 – Estatísticas e Relatórios
 
-(12/09/2025) – 20% da nota
 
 Task 13: Coletar estatísticas (total de interações, pergunta mais feita, uso de personalidades).
 
@@ -69,9 +66,7 @@ Task 15: Exibir sugestões de perguntas frequentes.
 
 Task 16: Organizar classes e arquivos em módulos distintos.
 
-Entrega Final – Apresentação e Documentação
-
-40% da nota
+Entrega Final 
 
 Task 17: Código-fonte organizado em módulos.
 
@@ -85,4 +80,3 @@ Task 21: Arquivo de aprendizado (aprendizado.txt).
 
 Task 22: README completo (descrição, execução, integrantes, prints).
 
-Task 23: Apresentação (15 min) sobre tema, funcionalidades, dificuldades e aprendizados.
