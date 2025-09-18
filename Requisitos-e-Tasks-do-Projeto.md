@@ -23,7 +23,7 @@ O chatbot deve:
 
 ### 📌 Tasks do Projeto
 
-**Entrega 01 – Planejamento** 
+###**Entrega 01 – Planejamento** 
 
 Task 01: Definir o tema do chatbot.
 
@@ -39,7 +39,7 @@ Task 06: Criar arquivo de perguntas/respostas.
 
 Task 07: Iniciar interface principal (loop no terminal).
 
-**Entrega 02 - Funcionalidades Intermediárias**
+### **Entrega 02 - Funcionalidades Intermediárias**
 
 
 Task 08: Implementar troca de personalidade em execução.
@@ -52,7 +52,7 @@ Task 11: Exibir histórico anterior (últimas 5 interações).
 
 Task 12: Salvar histórico de conversas em .txt.
 
-**Entrega 03 – Estatísticas e Relatórios**
+### **Entrega 03 – Estatísticas e Relatórios**
 
 
 Task 13: Coletar estatísticas (total de interações, pergunta mais feita, uso de personalidades).
@@ -63,7 +63,7 @@ Task 15: Exibir sugestões de perguntas frequentes.
 
 Task 16: Organizar classes e arquivos em módulos distintos.
 
-**Entrega Final**
+### **Entrega Final**
 
 Task 17: Código-fonte organizado em módulos.
 
