@@ -87,3 +87,15 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 
 
 <img width="1428" height="777" alt="sugestao" src="https://github.com/user-attachments/assets/c484c489-44b5-4571-b723-d8fec856de3c" />
+
+
+**No canto inferior esquerdo, haverá um ícone de uma lixeira que serve para limpar a conversa após o usuário clicar nela.(seguue na foto abaixo)**
+
+
+<img width="1419" height="771" alt="limparconversa" src="https://github.com/user-attachments/assets/033aeed9-e21d-413e-af2a-7e1e73cdf3b5" />
+
+
+**Após limpar a conversa, será limpa a interação no chat com o bot(segue na foto)**
+
+
+<img width="1275" height="759" alt="conversa limpa" src="https://github.com/user-attachments/assets/b901bb8e-c3e2-468b-8b7a-b871f89063e8" />
