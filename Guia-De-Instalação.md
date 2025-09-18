@@ -86,7 +86,7 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 **Ao clicar na lacuna escrita com "💡 Ver sugestões de perguntas" o bot baixará uma aba com as perguntas frequentes realizadas pelo usuário, o usuário pode clicar na pergunta frequente e o bot o responderá** (circundado de azul na foto abaixo)
 
 
-<img width="1428" height="777" alt="sugestao" src="https://github.com/user-attachments/assets/c484c489-44b5-4571-b723-d8fec856de3c" />
+<img width="1428" height="600" alt="sugestao" src="https://github.com/user-attachments/assets/c484c489-44b5-4571-b723-d8fec856de3c" />
 
 
 **No canto inferior esquerdo, haverá um ícone de uma lixeira que serve para limpar a conversa após o usuário clicar nela.(seguue na foto abaixo)**
