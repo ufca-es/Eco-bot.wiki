@@ -31,3 +31,11 @@ Educar de forma interativa sobre reciclagem de diferentes tipos de materiais
 `Implementar um sistema de personalidades adaptativas que modula respostas sem alterar o conteúdo factual`
 
 `Desenvolver uma interface intuitiva usando Tkinter para ampla acessibilidade`
+
+🌍 Objetivos Ambientais
+
+`Incentivar a conscientização ambiental através da tecnologia`
+
+`Reduzir contaminação por descarte inadequado através da educação`
+
+`Fomentar hábitos sustentáveis no dia a dia dos usuários`
