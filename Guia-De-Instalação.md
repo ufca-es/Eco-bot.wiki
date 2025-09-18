@@ -63,9 +63,12 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 
 ## ✍️Guias De Uso / Funcionalidades - Interface
 
-**No canto superior esquerdo, o usuário pode estar alterando a personalidade do bot. Segue a imagem:**
+**No canto superior esquerdo, o usuário pode estar alterando a personalidade do bot para engraçada,formal ou rude. (Segue objeto citado circundado de vermelho na imagem)**
 <img width="1436" height="600" alt="fotopersonc" src="https://github.com/user-attachments/assets/f3ec0db9-7023-480e-8bbf-ea98abe95658" />
 
+Ao lado esquerdo o EcoBot mostrará as 5 interações anteriores. 
+
+<img width="1417" height="600" alt="interações" src="https://github.com/user-attachments/assets/105c2142-a3fe-49e7-a2f5-0465bad1377f" />
 
 
 
