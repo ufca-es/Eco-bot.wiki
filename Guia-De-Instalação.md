@@ -48,7 +48,8 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 **Caso o usuário queira mudar a personalidade durante a execução do bot, ele deve digitar algo relacionado a "Mudar personalidade", e logo após aparecerá a escolha inical de personalidade do EcoBot, segue o exemplo:**
 
-<img width="619" height="192" alt="image" src="https://github.com/user-attachments/assets/4f49fde9-5eb1-4d87-b1a2-4dc9a63a1b6e" />
+<img width="447" height="187" alt="image" src="https://github.com/user-attachments/assets/53f97014-276f-40ae-903b-f382b6a4c746" />
+
 
 
 
