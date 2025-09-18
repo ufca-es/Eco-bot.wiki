@@ -25,55 +25,55 @@ O chatbot deve:
 
 ### **Entrega 01 – Planejamento** 
 
-Task 01: Definir o tema do chatbot.
+`Task 01:` Definir o tema do chatbot.
 
-Task 02: Definir as personalidades (mínimo 3).
+`Task 02:` Definir as personalidades (mínimo 3).
 
-Task 03: Rascunhar fluxo básico de conversa.
+`Task 03:` Rascunhar fluxo básico de conversa.
 
-Task 04: Esboçar classes de domínio e módulos.
+`Task 04:` Esboçar classes de domínio e módulos.
 
-Task 05: Configurar repositório no GitHub.
+`Task 05:` Configurar repositório no GitHub.
 
-Task 06: Criar arquivo de perguntas/respostas.
+`Task 06:` Criar arquivo de perguntas/respostas.
 
-Task 07: Iniciar interface principal (loop no terminal).
+`Task 07:` Iniciar interface principal (loop no terminal).
 
 ### **Entrega 02 - Funcionalidades Intermediárias**
 
 
-Task 08: Implementar troca de personalidade em execução.
+`Task 08:` Implementar troca de personalidade em execução.
 
-Task 09: Respostas aleatórias para mesma pergunta.
+`Task 09:` Respostas aleatórias para mesma pergunta.
 
-Task 10: Persistência do aprendizado em arquivo.
+`Task 10:` Persistência do aprendizado em arquivo.
 
-Task 11: Exibir histórico anterior (últimas 5 interações).
+`Task 11:` Exibir histórico anterior (últimas 5 interações).
 
-Task 12: Salvar histórico de conversas em .txt.
+`Task 12:` Salvar histórico de conversas em .txt.
 
 ### **Entrega 03 – Estatísticas e Relatórios**
 
 
-Task 13: Coletar estatísticas (total de interações, pergunta mais feita, uso de personalidades).
+`Task 13:` Coletar estatísticas (total de interações, pergunta mais feita, uso de personalidades).
 
-Task 14: Gerar relatório legível (relatorio.txt).
+`Task 14:` Gerar relatório legível (relatorio.txt).
 
-Task 15: Exibir sugestões de perguntas frequentes.
+`Task 15:` Exibir sugestões de perguntas frequentes.
 
-Task 16: Organizar classes e arquivos em módulos distintos.
+`Task 16:` Organizar classes e arquivos em módulos distintos.
 
 ### **Entrega 04 - entrega final**
 
-Task 17: Código-fonte organizado em módulos.
+`Task 17:` Código-fonte organizado em módulos.
 
-Task 18: Arquivos de dados (.txt ou .json).
+`Task 18:` Arquivos de dados (.txt ou .json).
 
-Task 19: Relatório final (relatorio.txt).
+`Task 19:` Relatório final (relatorio.txt).
 
-Task 20: Histórico (historico.txt).
+`Task 20:` Histórico (historico.txt).
 
-Task 21: Arquivo de aprendizado (aprendizado.txt).
+`Task 21:` Arquivo de aprendizado (aprendizado.txt).
 
-Task 22: README completo (descrição, execução, integrantes, prints).
+`Task 22:` README completo (descrição, execução, integrantes, prints).
 
