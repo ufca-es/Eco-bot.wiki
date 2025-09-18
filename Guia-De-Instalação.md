@@ -32,7 +32,7 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 * `Exemplo: “Lava, tira o rótulo e leva pra reciclagem. Pronto.”`
 * `O usuário escolhe a personalidade ao iniciar o sistema e pode trocá-la durante a execução. O sistema mantém um contador de uso de cada personalidade e registra em arquivo.`
 
-## ✍️Guias De Uso - Funcionalidades 
+## ✍️Guias De Uso / Funcionalidades - Prompt
 
 **Após executar o "python main.py", irá aparecer as personalidade e qual o usuário pode escolher.**
 
