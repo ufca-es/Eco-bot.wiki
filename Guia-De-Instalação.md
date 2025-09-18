@@ -1,4 +1,4 @@
-## 🚀 Como Executar:
+## 🚀 Como Executar
 
 1. Clone este repositório:
 * ` git clone https://github.com/ufca-es/Eco-bot.git`
