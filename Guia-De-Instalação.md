@@ -54,7 +54,11 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 Você pode acessar esse relatório que ficará salvo dentro da pasta responses em um arquivo .txt
 
-<img width="761" height="158" alt="image" src="https://github.com/user-attachments/assets/8255840d-88f9-40ad-8bfc-97a5997f33c6" /> <img width="263" height="177" alt="image" src="https://github.com/user-attachments/assets/cb9f72e1-f6bf-43b4-afca-31e18694775a" />
+<img width="761" height="158" alt="image" src="https://github.com/user-attachments/assets/8255840d-88f9-40ad-8bfc-97a5997f33c6" /> 
+
+**Relatório Gerado:**
+
+<img width="263" height="177" alt="image" src="https://github.com/user-attachments/assets/cb9f72e1-f6bf-43b4-afca-31e18694775a" />
 
 
 
