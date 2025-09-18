@@ -114,3 +114,7 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 * **o .txt gerado:**
 
 <img width="546" height="107" alt="image" src="https://github.com/user-attachments/assets/abe64109-1c02-4160-9b2a-e7b7376f3789" />
+
+* **Caso o usuário pergunte algo que o bot nao saiba, ele entrará no modo aprendizado. No qual o usuário pode digitar uma resposta e ensiná-lo, ou não. Ao clicar em "ensinar" o bot aprende uma resposta para aquela pergunta (circulado em azul na foto abaixo) E ao clicar em "Esquecer" o bot desconsidera o aprendizado.(Ciculador de verde na foto abaixo)**
+
+<img width="941" height="540" alt="aprendizado" src="https://github.com/user-attachments/assets/a67c7012-8963-4983-bf6a-f4c7a8e5cf47" />
