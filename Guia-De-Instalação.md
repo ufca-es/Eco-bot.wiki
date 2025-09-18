@@ -50,6 +50,13 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 <img width="447" height="187" alt="image" src="https://github.com/user-attachments/assets/53f97014-276f-40ae-903b-f382b6a4c746" />
 
+**Após o usuário terminar suas internações, e escrevera palavra "sair" (ou palavras relacionadas a se despedir) o ChatBot irá gerar um resumo das interações do usuário com o ChatBot**
+
+Você pode acessar esse relatório que ficará salvo dentro da pasta responses em um arquivo .txt
+
+<img width="761" height="158" alt="image" src="https://github.com/user-attachments/assets/8255840d-88f9-40ad-8bfc-97a5997f33c6" />
+
+<img width="263" height="177" alt="image" src="https://github.com/user-attachments/assets/cb9f72e1-f6bf-43b4-afca-31e18694775a" />
 
 
 
