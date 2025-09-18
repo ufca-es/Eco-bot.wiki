@@ -43,7 +43,7 @@ Além de ensinar, o projeto também serve como exemplo prático de programação
 
 ## 🛠️Tecnologias utilizadas
 
-* `Python 3.x`[![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://python.org)
+* `Python 3.x` [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://python.org)
 
 * `Tkinter (Interface gráfica)`
 
