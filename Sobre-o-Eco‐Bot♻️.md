@@ -3,11 +3,11 @@ O Eco-bot foi pensado como uma ferramenta de apoio didático e lúdico, que pode
 
 Além de ensinar, o projeto também serve como exemplo prático de programação em Python, integrando conceitos como:
 
-Uso de interfaces gráficas com Tkinter.
+`Uso de interfaces gráficas com Tkinter.`
 
-Estruturação de código com classes e funções.
+`Estruturação de código com classes e funções.`
 
-Implementação de mudança de comportamento através de diferentes personalidades.
+`Implementação de mudança de comportamento através de diferentes personalidades.`
 
 ## Objetivos do projeto 
 
