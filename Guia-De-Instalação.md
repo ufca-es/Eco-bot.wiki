@@ -34,13 +34,25 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 ## ✍️Guias De Uso
 
-Após executar o "python main.py", aparecerá as personalidades, qual personalidade o usuário pode escolher.
+**Após executar o "python main.py", irá aparecer as personalidade e qual o usuário pode escolher.**
 
 <img width="433" height="147" alt="image" src="https://github.com/user-attachments/assets/ee05c6bf-b5d9-4dbb-8a54-50975f999fda" />
 
-Após a sua escolha de personalidade, o EcoBot mostrará as 5 interações anteriores, junto com as perguntas mais frequentes.
+**Após a sua escolha de personalidade, o EcoBot mostrará as 5 interações anteriores, junto com as perguntas mais frequentes.**
 
 <img width="998" height="395" alt="image" src="https://github.com/user-attachments/assets/d750c91c-7967-4c02-bb3e-3e02274e27bf" />
+
+**Exemplos de uso da personalidade "engracada" após digitar "Olá"**
+
+<img width="996" height="272" alt="image" src="https://github.com/user-attachments/assets/d14d97ef-48a3-417b-9338-ce759bea3206" />
+
+**Caso o usuário queira mudar a personalidade durante a execução do bot, ele deve digitar algo relacionado a "Mudar personalidade", e logo após aparecerá a escolha inical de personalidade do EcoBot, segue o exemplo:**
+
+<img width="619" height="192" alt="image" src="https://github.com/user-attachments/assets/4f49fde9-5eb1-4d87-b1a2-4dc9a63a1b6e" />
+
+
+
+
 
 
 
