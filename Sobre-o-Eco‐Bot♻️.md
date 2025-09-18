@@ -9,11 +9,9 @@ Além de ensinar, o projeto também serve como exemplo prático de programação
 
 * `Implementação de mudança de comportamento através de diferentes personalidades.`
 
-## Objetivos do projeto 
+## 🎯Objetivos do projeto 
 
 ***
-
-🎯 Objetivos do Projeto EcoBot
 
 🌱 Objetivos Educacionais
 
