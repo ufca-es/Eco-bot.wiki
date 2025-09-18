@@ -1,1 +1,1 @@
-Este projeto é um chatbot educativo desenvolvido em Python com Tkinter que ensina sobre reciclagem de materiais. Além disso, o bot possui personalidades diferentes (formal, engraçada e rude), que afetam o tom da resposta, mas não o conteúdo.
+O Eco-bot é um chatbot educativo desenvolvido em Python, utilizando a biblioteca Tkinter para a interface gráfica. Seu principal objetivo é ensinar sobre reciclagem de materiais, promovendo a conscientização ambiental de forma acessível e interativa.
