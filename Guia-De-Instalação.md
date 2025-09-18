@@ -38,7 +38,7 @@ Após executar o "python main.py", aparecerá as personalidades, qual personalid
 
 <img width="433" height="147" alt="image" src="https://github.com/user-attachments/assets/ee05c6bf-b5d9-4dbb-8a54-50975f999fda" />
 
-Após a sua escolha de personalidade, o EcoBot mostrará as 5 interações anteriores.
+Após a sua escolha de personalidade, o EcoBot mostrará as 5 interações anteriores, junto com as perguntas mais frequentes.
 
 <img width="998" height="395" alt="image" src="https://github.com/user-attachments/assets/d750c91c-7967-4c02-bb3e-3e02274e27bf" />
 
