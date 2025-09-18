@@ -63,6 +63,9 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 
 ## ✍️Guias De Uso / Funcionalidades - Interface
 
+**No canto superior esquerdo, o usuário pode estar alterando a personalidade do bot. Segue a imagem:**
+<img width="1436" height="779" alt="fotopersonc" src="https://github.com/user-attachments/assets/f3ec0db9-7023-480e-8bbf-ea98abe95658" />
+
 
 
 
