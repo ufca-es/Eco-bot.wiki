@@ -61,6 +61,7 @@ Você pode acessar esse relatório que ficará salvo dentro da pasta responses e
 <img width="263" height="177" alt="image" src="https://github.com/user-attachments/assets/cb9f72e1-f6bf-43b4-afca-31e18694775a" />
 
 
+## ✍️Guias De Uso / Funcionalidades - Interface
 
 
 
