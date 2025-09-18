@@ -10,3 +10,13 @@ Estruturação de código com classes e funções.
 Implementação de mudança de comportamento através de diferentes personalidades.
 
 ## Objetivos do projeto 
+
+🎯 Objetivos do Projeto EcoBot
+🌱 Objetivos Educacionais
+Educar de forma interativa sobre reciclagem de diferentes tipos de materiais
+
+Fornecer informações precisas sobre separação, limpeza e destinação correta de resíduos
+
+Criar uma base de conhecimento acessível sobre sustentabilidade ambiental
+
+Promover a aprendizagem contínua através de respostas contextualizadas
