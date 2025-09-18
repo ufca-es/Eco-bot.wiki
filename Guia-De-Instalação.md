@@ -76,7 +76,7 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 * **Logo após a interação aparecerá um bloco com o nome "Pergunta: "sua pergunta" " (circundado de verde na foto abaixo)**
 
-* **Depois, aparecerá a resposta do EcoBot. (circuncidado de amarelo na foto abaixo)**
+* **Depois, aparecerá a resposta do EcoBot. (circundado de amarelo na foto abaixo)**
 
 
 <img width="1295" height="749" alt="conversas" src="https://github.com/user-attachments/assets/1069652e-1f67-433d-8d9b-d972b0dc2f5a" />
