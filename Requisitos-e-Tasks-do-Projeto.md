@@ -23,7 +23,7 @@ O chatbot deve:
 
 ### 📌 Tasks do Projeto
 
-###**Entrega 01 – Planejamento** 
+### **Entrega 01 – Planejamento** 
 
 Task 01: Definir o tema do chatbot.
 
