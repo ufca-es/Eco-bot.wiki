@@ -111,4 +111,6 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 <img width="1058" height="813" alt="conversasalva" src="https://github.com/user-attachments/assets/6599d2fc-6d40-407f-bd54-72488e8b94b9" />
 
+* **o .txt gerado:**
 
+<img width="546" height="107" alt="image" src="https://github.com/user-attachments/assets/abe64109-1c02-4160-9b2a-e7b7376f3789" />
