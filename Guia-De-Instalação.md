@@ -88,7 +88,7 @@ O EcoBot pode responder de diferentes formas, dependendo da personalidade escolh
 
 <img width="1417" height="600" alt="interações" src="https://github.com/user-attachments/assets/105c2142-a3fe-49e7-a2f5-0465bad1377f" />
 
-* **Na parte de conversa com o bot, o usuário deve colocar sua pergunta na lacuna escrita "Digite sua pergunta" (circundado de verme na foto abaixo)**
+* **Na parte de conversa com o bot, o usuário deve colocar sua pergunta na lacuna escrita "Digite sua pergunta" (circundado de vermelho na foto abaixo)**
 
 * **Logo após a interação aparecerá um bloco com o nome "Pergunta: "sua pergunta" " (circundado de verde na foto abaixo)**
 
