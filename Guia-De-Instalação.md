@@ -1,13 +1,27 @@
 ## 🚀 Como Executar
 
 1. Clone este repositório:
-* ` git clone https://github.com/ufca-es/Eco-bot.git`
 
-2. Entre no diretório:
-* `cd Eco-bot`
+   ```bash
+   git clone https://github.com/ufca-es/Eco-bot.git
+   cd ecobot/Ecobot
+   ```
+2. Criar ambiente virtual (recomendado)
 
-3. Execute o projeto:
-* `python main.py`
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate   # Linux/Mac
+   venv\Scripts\activate      # Windows (PowerShell)
+   ```
+ 
+3. Instalar dependências
+ ```bash
+    pip install -r requirements.txt
+   ```
+4. Executar a versão com Streamlit (interface gráfica)
+ ```bash
+    streamlit run app.py
+   ```
 
 ## 📚Sistema de Personalidades
 
