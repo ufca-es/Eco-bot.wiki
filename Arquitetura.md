@@ -1,3 +1,6 @@
+## 🗂️ Estrutura de Arquivos
+
+```bash
 📂 Ecobot/
 ├── 📂 classes/
 │   ├── chatbot.py             # Lógica principal do chatbot
@@ -18,3 +21,4 @@
 ├── helpers.py                 # Funções auxiliares gerais
 ├── main.py                    # Versão CLI (terminal) do chatbot
 └── app.py                     # Interface principal com Streamlit
+```
