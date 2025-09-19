@@ -4,7 +4,9 @@
 
    ```bash
    git clone https://github.com/ufca-es/Eco-bot.git
-   cd ecobot/Ecobot
+   cd SuaPasta/Ecobot
+   exemplo: C:\Users\Usuario\AreaDeTrabalho\bot\Eco-bot-main\Ecobot
+
    ```
 2. Criar ambiente virtual (recomendado)
 
