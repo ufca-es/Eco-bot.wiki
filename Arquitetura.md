@@ -66,10 +66,33 @@ O Eco-Bot segue uma arquitetura em camadas simples:
 ## Classes
 
 ### `classes.chatbot.ChatBot`
-Responsável por orquestrar a seleção de respostas.  
-- **`__init__`**: inicia personalidade e sessão (dependente de `ChatBotMemory`).  
-- **`reply`**: pipeline de resposta → *match exato → busca por keywords → aprendizado prévio → modo learning*.  
-- **`learning`**: coleta respostas do usuário e salva em `learning_responses.json`.  
+Representa um estilo de resposta (personalidade) do chatbot, adaptado para interfaces web.
+- `__init__` – Construtor que repassa os dados de personalidade (`data`) para a classe pai `ChatBotReply`.
+- **(Herança)** – Herda toda a lógica de processamento, resposta (`reply`), normalização (`normalize`) e memória da classe `ChatBotReply`.
+
+---
+
+### `classes.chatbot_reply.ChatBotReply`
+Responsável por processar a entrada, normalizar o texto e encontrar a melhor resposta.
+- `stop_words` – Conjunto de palavras (artigos, preposições, etc.) ignoradas na normalização.
+- `name` – O nome do chatbot, usado nos logs e na resposta final.
+- `responses` – Dicionário principal com os pares de perguntas e respostas.
+- `keywords` – Dicionário de palavras-chave para correspondência secundária de respostas.
+- `memory` – Instância da `ChatBotMemory` para registrar o histórico da sessão.
+- `remove_punctuation` – Método estático que remove pontuação do texto.
+- `remove_accents` – Método estático que remove acentos do texto.
+- `remove_stop_words` – Remove as `stop_words` de uma lista de palavras.
+- `normalize` – Executa a pipeline completa de limpeza e normalização do texto.
+- `reply` – Método principal que encontra a resposta (via fuzzy match ou keywords) ou ativa o aprendizado.
+
+---
+
+### `classes.chatbot_learning.ChatBotLearning`
+Responsável por coletar e persistir novas respostas quando o bot não sabe responder.
+- `name` – O nome do chatbot, usado para logs e interação.
+- `memory` – Instância da `ChatBotMemory` para registrar o processo de aprendizado.
+- `path` – Caminho centralizado do arquivo JSON (`learning_responses.json`) onde as respostas aprendidas são salvas.
+- `learning` – Método que ativa o modo de aprendizado, solicita a resposta ao usuário e a salva no arquivo JSON.
 
 ---
 
